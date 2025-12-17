@@ -1,0 +1,84 @@
+body
+{
+background-color: #faeaf3;
+}
+h1,h2,h3
+{
+	font-family:arial black,comic;
+}
+p
+{
+	font-size:20px;
+}
+section
+{
+	background-color:#f5f5dc;
+	font-family:arial black, comic;
+	padding:8px;
+	color: #f5f5dc;
+	font-size:16px;
+	text-align:center;
+}
+img,video
+{
+	max-width: 100%;
+}
+nav
+{
+
+	height: 35px;
+	font-family:geogia;
+	font-weight: bold;
+}
+nav ul 
+{
+	height: auto;
+	margin:0px;
+	padding: 10px;
+}
+nav li 
+{
+display:inline;
+padding:10px;
+margin: auto 1px;	
+}	
+nav a 
+{
+text-decoration: nome;
+color: #f5f5dc
+padding: 8px 8px 8px ;	
+}
+nav a: houver
+{
+	backgroud -color :#f5f5dc
+	color :#000005
+}
+@media all and (min-width:400px)
+{
+body
+{
+width:400px ;
+margin:auto{
+
+}
+}
+@media all (max max-width:400px)
+
+	nav
+height: 100px;
+}
+nav li 
+{
+	display: block;
+	padding: 10px;
+	margin: 0px
+}
+
+.botoes {
+	text-align: center;
+	padding: 10px;
+	display: flex;
+	margin: 0;
+	list-style-type: none;
+	gap: 20px;
+}
